@@ -3,6 +3,8 @@
 A GPU-accelerated, open-source study of the relationship between **circuit depth** and
 **observable error** under realistic noise, built in [NVIDIA CUDA-Q](https://nvidia.github.io/cuda-quantum/).
 
+*By Özgür Nazlı — Research Assistant, İzmir University of Economics; MSc student, Middle East Technical University (METU).*
+
 Every quantum algorithm faces the same wall: the deeper the circuit, the more noise drags the
 result away from the ideal answer. This project measures *how fast* that happens and *what controls
 the rate* — across multiple noise channels, qubit counts, noise strengths, and observables — and
@@ -160,9 +162,9 @@ If this tool is useful in your work, please cite the repository:
 
 ```bibtex
 @software{noise_depth_cudaq,
-  author  = {Your Name},
+  author  = {Özgür Nazlı},
   title   = {Noise--Depth: a GPU-accelerated study of the noise--depth relationship in CUDA-Q},
   year    = {2026},
-  url     = {https://github.com/your-username/your-repo}
+  url     = {https://github.com/OzgurNazli/Noise-Depth-Relation}
 }
 ```
