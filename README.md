@@ -153,8 +153,7 @@ the results or run the tool on their own circuits.
 
 ## Acknowledgements
 
-Developed with support from the [Unitary Foundation](https://unitary.foundation/) microgrant
-program. Built on [NVIDIA CUDA-Q](https://nvidia.github.io/cuda-quantum/).
+Built on [NVIDIA CUDA-Q](https://nvidia.github.io/cuda-quantum/).
 
 ## Citation
 
